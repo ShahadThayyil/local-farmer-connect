@@ -10,8 +10,8 @@ const Marketplace = () => {
   const products = [
     { id: 1, name: "Fresh Red Tomatoes", category: "Vegetables", price: 45, location: "Kollam", image: "https://images.unsplash.com/photo-1592924357228-91a4daadcfea?auto=format&fit=crop&q=80&w=1000" },
     { id: 2, name: "Organic Bananas", category: "Fruits", price: 60, location: "Trivandrum", image: "https://images.unsplash.com/photo-1603833665858-e61d17a86224?auto=format&fit=crop&q=80&w=1000" },
-    { id: 3, name: "Tapioca (Kappa)", category: "Tubers", price: 30, location: "Kottayam", image: "https://images.unsplash.com/photo-1623851934374-2780e060032f?auto=format&fit=crop&q=80&w=1000" },
-    { id: 4, name: "Curry Leaves", category: "Vegetables", price: 20, location: "Nearby", image: "https://images.unsplash.com/photo-1636215772428-26514749f7ba?auto=format&fit=crop&q=80&w=1000" },
+    { id: 3, name: "Tapioca (Kappa)", category: "Tubers", price: 30, location: "Kottayam", image: "https://5.imimg.com/data5/SELLER/Default/2021/9/CI/LA/XL/137278995/fresh-tapioca-roots.jpeg" },
+    { id: 4, name: "Curry Leaves", category: "Vegetables", price: 20, location: "Nearby", image: "https://mangaalharvest.com/cdn/shop/products/Curryleaves.jpg?crop=center&height=2048&v=1595610614&width=2048" },
   ];
 
   const filteredProducts = products.filter((p) => {
